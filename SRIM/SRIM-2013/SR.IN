@@ -1,0 +1,17 @@
+---Stopping/Range Input Data (Number-format: Period = Decimal Point)
+---Output File Name
+"Hydrogen in Fe-Cr-Ni"
+---Ion(Z), Ion Mass(u)
+1   1.008
+---Target Data: (Solid=0,Gas=1), Density(g/cm3), Compound Corr.
+0    7.85    1
+---Number of Target Elements
+ 3 
+---Target Elements: (Z), Target name, Stoich, Target Mass(u)
+26   "Iron"                  55            55.847
+24   "Chromium"              20            51.996
+28   "Nickel"                25            58.69
+---Output Stopping Units (1-8)
+ 5
+---Ion Energy : E-Min(keV), E-Max(keV)
+ 10    10000
