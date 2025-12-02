@@ -7,18 +7,18 @@ TRIM  Version  Number  /  Calculation Name
 ION DATA:At.Numb, Mass(amu), Energy (keV) , Angle to Target
           8     15.9994  1.7500E+03    00.0
 ION NUMB: Current, Total, AutoSave, Transmitted, Backscattered 
-        32000 100000  32000    0    26
+        30000 30000  32000    0    22
 CURRENT ION: Energy(eV),  Depth (X,Y,Z), Trajectory: Cos(X,Y,Z), Sin(X)
-5.92770E-01 1.50018E+04 -2.49248E+03 3.17617E+03 -0.852627 0.285510 -0.437620 0.522520
+5.47265E-01 1.45500E+04 -1.22208E+03 1.98884E+03 0.250645 0.832795 0.493589 0.968079
 ION AVGS:  Range,      Straggling,   Vacancies/Ion
-        1.4663E+04   2.0073E+03   1.9538E+03
+        1.4655E+04   1.9867E+03   3.4954E+03
 ION SUMS:  Range,Straggling,(Vacancies,Replacements,Interstitials)/Ang.
-4.68821E+008  7.00294E+012  1.06022E+017  1.62270E+021  2.08401E+005  0.00000E+000  0.00000E+000  0.00000E+000
+4.39336E+008  6.55690E+012  9.91644E+016  1.51594E+021  3.49544E+005  1.60577E+004  3.65594E+005  2.39200E+003
 Ion Y-Z Lateral Data :  Range, Straggling, Kurtosis, Radial Dev.
-7.18337E+007  2.56554E+011  1.12861E+008  5.12126E+011
-3.52977E+003  1.88619E+003  2.24663E+003  2.83264E+003  1.50028E+004
+6.75634E+007  2.40612E+011  1.06372E+008  4.84370E+011
+3.54833E+003  1.88861E+003  2.25377E+003  2.83307E+003  1.45481E+004
 Cascade Type, FileFLAGS: Sputter, Ranges, Backscatter, Transmit, Collisions, Random Seeds(2)
-  1 0 0 0 0 0 1 776291515 1835331072
+  2 0 0 0 0 0 0 57633275 156425442
 TGT DATA: ------- Numb.Elements, Numb.Layers -----------------
                        4           2
 TGT DATA: Atomic Numb, Mass,  Disp., Binding, Surf. Energy(eV)
@@ -32,7 +32,7 @@ TGT Layers: Name      Width(A),    Depth(A), Density(g/cm3), Stoichiometry (Tgt.
 Lowest E,  Ed(min)  (eV)
  1             12 
 Total Sputtered Atoms and Energy (eV)     (Target Atoms 1 - 4  )
-    0.000E+000 0.000E+000    0.000E+000 0.000E+000    0.000E+000 0.000E+000    0.000E+000 0.000E+000 
+    1.341E+003 3.082E+006    1.051E+003 5.511E+005    0.000E+000 0.000E+000    0.000E+000 0.000E+000 
 Plot Display Start Depth (A), End Depth(A), Depth Resolution (Ang.)
  0             30000         300 
 Plotting Colors from TRIM.CFG

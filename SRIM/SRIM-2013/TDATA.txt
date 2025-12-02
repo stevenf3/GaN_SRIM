@@ -3,9 +3,6 @@
 =======================================
       Data  of  TRIM  Calculation      
 =======================================
---------------------------------------------------------------------
-    Recoil/Damage Calculations made with Kinchin-Pease Estimates    
---------------------------------------------------------------------
 Ion =  O ( 8)   Ion Mass= 015.9994
 Energy  = 1750000.E-03 keV
 Ion Angle to Surface = 0 degrees
@@ -33,12 +30,12 @@ Target energies for target atom =  N
 ====================================================================
 Depth Range of Tabulated Data=  000000.E+00  -  300000.E-01  Angstroms
 ====================================================================
-Total Ions calculated =  010000
-Average Range         =   14653.E+00 Angstroms
-Average Straggling    =   20265.E-01 Angstroms
-Average Vacancy/Ion   =   19625.E-01
+Total Ions calculated =  030000
+Average Range         =   14655.E+00 Angstroms
+Average Straggling    =   19867.E-01 Angstroms
+Average Vacancy/Ion   =   34954.E-01
 ====================================================================
-Total Backscattered Ions=  10 
+Total Backscattered Ions=  22 
 Total Transmitted Ions  =  0 
 ====================================================================
 See files SRIM Outputs\*.txt for tables :
